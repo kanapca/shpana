@@ -117,6 +117,7 @@ GameObject:
   - component: {fileID: 6610964672669301364}
   - component: {fileID: 5353297610582297353}
   - component: {fileID: 789662033677020255}
+  - component: {fileID: 3614827685889469951}
   m_Layer: 0
   m_Name: player
   m_TagString: Untagged
@@ -237,7 +238,7 @@ MonoBehaviour:
   walkSpeed: 5
   rotateSpeed: 5
   jumpSpeed: 5
-  menuObj: {fileID: 0}
+  menuObj: {fileID: 1223929374820485110, guid: e9eb8f65c3b96f14b85ae6d813bd85b5, type: 3}
 --- !u!54 &789662033677020255
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -265,6 +266,19 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 112
   m_CollisionDetection: 0
+--- !u!114 &3614827685889469951
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2999753197366811930}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f3e95979c0bdecc468b6c50846fd8ec3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ReBind
+  InputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
 --- !u!1 &4338786529768978601
 GameObject:
   m_ObjectHideFlags: 0

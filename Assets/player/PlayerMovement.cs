@@ -38,6 +38,11 @@ public class PlayerMovement : MonoBehaviour
 
         m_rigidbody = GetComponent<Rigidbody>();
         m_collider = GetComponent<Collider>();
+
+        var rebinds = PlayerPrefs.GetString("rebinds");
+        if(!string.IsNullOrEmpty(rebinds)){
+            InputActions.LoadBindingOverridesFromJson(rebinds);
+        }
     }
 
     private void Update(){
