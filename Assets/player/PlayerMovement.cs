@@ -8,6 +8,7 @@ public class PlayerMovement : MonoBehaviour
     private InputAction m_moveAction;
     private InputAction m_lookAction;
     private InputAction m_jumpAction;
+    private InputAction m_menuAction;
 
     private Vector2 m_moveAmt;
     private Vector2 m_lookAmt;
@@ -18,6 +19,8 @@ public class PlayerMovement : MonoBehaviour
     public float rotateSpeed = 5;
     public float jumpSpeed = 5;
     private bool onGround = false;
+
+    public GameObject menuObj;
 
     private void OnEnable(){
         InputActions.FindActionMap("Player").Enable();
@@ -30,6 +33,7 @@ public class PlayerMovement : MonoBehaviour
     private void Awake(){
         m_moveAction = InputSystem.actions.FindAction("Move");
         m_lookAction = InputSystem.actions.FindAction("Look");
+        m_menuAction = InputSystem.actions.FindAction("menu");
         m_jumpAction = InputSystem.actions.FindAction("Jump");
 
         m_rigidbody = GetComponent<Rigidbody>();
@@ -44,6 +48,17 @@ public class PlayerMovement : MonoBehaviour
             
             Jump();
         }
+
+        if(m_menuAction.WasPressedThisFrame()){
+            Menu();
+        }
+    }
+
+    public void Menu(){
+        if(menuObj.activeInHierarchy){
+            menuObj.SetActive(false);
+        }
+        else menuObj.SetActive(true);
     }
 
     public void Jump(){
