@@ -1,0 +1,6 @@
+<ui:UXML xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/button.uss?fileID=7433441132597879392&amp;guid=1e24cd1d66642a84289bad00f8069ca3&amp;type=3#button"/>
+    <ui:VisualElement style="flex-grow: 1; width: 400px; bottom: 0; right: auto; top: 0; position: absolute;">
+        <ui:Button text="Нажми на меня &lt;3" style="height: 82px; width: 189px; -unity-text-align: middle-center; bottom: auto; right: auto; top: auto; left: auto;"/>
+    </ui:VisualElement>
+</ui:UXML>

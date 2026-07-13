@@ -58,7 +58,9 @@ public class PlayerMovement : MonoBehaviour
         if(menuObj.activeInHierarchy){
             menuObj.SetActive(false);
         }
-        else menuObj.SetActive(true);
+        else{
+            menuObj.SetActive(true);
+        }
     }
 
     public void Jump(){
